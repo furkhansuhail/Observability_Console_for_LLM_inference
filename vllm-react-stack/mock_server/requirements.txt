@@ -1,0 +1,3 @@
+# GPU-free dependencies for the mock server. No torch, no vllm.
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
